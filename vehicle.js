@@ -52,7 +52,7 @@ export class Vehicle {
                 return steer;
             }
 
-            update(all) {
+            update(all, canvas) {
                 this.applyForce(this.separate(all));
                 if (this.target) this.applyForce(this.arrive(this.target));
 

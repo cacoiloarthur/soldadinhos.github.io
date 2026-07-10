@@ -8,7 +8,7 @@ function resize() { canvas.width = window.innerWidth; canvas.height = window.inn
 resize();
 window.addEventListener('resize', resize);
  
-const NUM_SOLDIERS = 10;
+const NUM_SOLDIERS = 9;
  
 const soldiers = [];
 for (let i = 0; i < NUM_SOLDIERS; i++) {

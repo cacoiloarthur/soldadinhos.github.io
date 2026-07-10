@@ -77,7 +77,7 @@ export class Vehicle {
                 }
             }
 
-            draw() {
+            draw(ctx) {
                 ctx.beginPath();
                 ctx.arc(this.position.x, this.position.y, raio, 0, Math.PI * 2);
                 ctx.fillStyle = this.selected ? 'yellow' : 'white';
